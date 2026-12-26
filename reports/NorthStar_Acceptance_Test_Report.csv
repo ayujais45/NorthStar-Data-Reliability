@@ -1,0 +1,9 @@
+Test ID,Test Name,Status,Details
+TEST 1,Duplicate-safe batch replay,PASS,Repeated batch replay did not increase the final unique order count.
+TEST 2,Partial-load recovery,PASS,Simulated recovery restored all unique records without duplicates.
+TEST 3,Schema drift detection,PASS,Actual schema matched expectations and simulated missing column was detected.
+TEST 4,Payment reconciliation anomaly detection,PASS,Detector identified 4 unmatched payments and 789 payments exceeding the variance threshold.
+TEST 5,Late-arriving data and watermark,PASS - SIMULATION,Watermark logic detected 1 synthetic late-arriving events. Actual late-arriving source file was unavailable.
+TEST 6,Before-and-after recovery verification,PASS,Simulated target matches source snapshot with no missing or extra IDs.
+TEST 7,Deterministic execution without AI,PASS,Both executions produced identical results using deterministic Python rules.
+TEST 8,Human approval and rejection gate,PASS - SIMULATION,Approval and rejection decisions were recorded; rejected action did not modify source data.
