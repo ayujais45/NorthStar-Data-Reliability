@@ -1,0 +1,2 @@
+timestamp,run_id,pipeline,incident_type,approver,approval_status,execution_status,execution_mode
+2026-12-26T14:33:22+05:30,RUN-0001,orders_pipeline,partial_load,Ayushi,Approved,Approved - Awaiting Controlled Execution,Approval Only - No Real Recovery

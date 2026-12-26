@@ -1,0 +1,12 @@
+﻿{
+  "dependencies": {
+    "orders_pipeline": [],
+    "payments_pipeline": [
+      "orders_pipeline"
+    ],
+    "delivery_pipeline": [
+      "payments_pipeline"
+    ],
+    "inventory_pipeline": []
+  }
+}

@@ -1,0 +1,5 @@
+pipeline,upstream_dependencies,latest_run_status,recovery_order,failed_upstream_dependencies,recovery_status,execution_mode
+orders_pipeline,None,WARNING,1,None,No Recovery Required,Planning Only
+payments_pipeline,orders_pipeline,SUCCESS,2,None,No Recovery Required,Planning Only
+delivery_pipeline,payments_pipeline,WARNING,3,None,No Recovery Required,Planning Only
+inventory_pipeline,None,SUCCESS,4,None,No Recovery Required,Planning Only

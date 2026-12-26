@@ -1,0 +1,7 @@
+run_id,incident_id,pipeline,run_time,expected_records,actual_records,record_variance,completion_percentage,affected_percentage,health_status
+RUN-INC-001,INC-001,Sales Pipeline,2026-12-26T12:49:15,10000,8500,-1500,85.0,15.0,Unhealthy
+RUN-INC-002,INC-002,Transaction Pipeline,2026-12-26T12:49:15,5000,5500,500,100,10.0,Unhealthy
+RUN-INC-003,INC-003,Payment Pipeline,2026-12-26T12:49:15,8000,7800,-200,97.5,2.5,Healthy
+RUN-INC-004,INC-004,Customer Pipeline,2026-12-26T12:49:15,6000,6000,0,100.0,100.0,Unhealthy
+RUN-INC-005,INC-005,Sales Pipeline,2026-12-26T12:49:15,4000,3600,-400,90.0,10.0,Unhealthy
+RUN-INC-006,INC-006,Product Pipeline,2026-12-26T12:49:15,3000,3000,0,100.0,8.0,Degraded

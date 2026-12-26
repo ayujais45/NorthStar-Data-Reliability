@@ -1,0 +1,43 @@
+run_id,pipeline,original_error_code,incident_type,severity,run_status,message
+RUN-0001,orders_pipeline,LOAD_PARTIAL,partial_load,Critical,FAILED,Target load stopped after 320 of 500 rows; partial batch detected.
+RUN-0002,delivery_pipeline,BATCH_REPLAY,duplicate_batch,Medium,WARNING,Batch replay after timeout; duplicate order IDs observed.
+RUN-0003,inventory_pipeline,PAY_RECON_DIFF,payment_mismatch,High,WARNING,Successful payment count and amount do not reconcile with paid orders.
+RUN-0004,inventory_pipeline,SCHEMA_DRIFT,schema_drift,Critical,FAILED,Incoming field unit_price changed type from decimal to string.
+RUN-0005,orders_pipeline,LATE_ARRIVAL,late_arriving_data,Medium,WARNING,Records have event dates earlier than stored watermark.
+RUN-0006,inventory_pipeline,DQ_THRESHOLD,quality_threshold_breach,Medium,WARNING,"Invalid dates, missing foreign keys, or negative quantities exceed threshold."
+RUN-0007,delivery_pipeline,RETRY_EXHAUSTED,source_delay,High,FAILED,Source data arrived later than expected.
+RUN-0009,orders_pipeline,RETRY_EXHAUSTED,retry_exhausted,Medium,WARNING,Retry limit reached.
+RUN-0010,delivery_pipeline,SOURCE_DELAY,timeout,Critical,FAILED,Task exceeded configured timeout.
+RUN-0012,orders_pipeline,SOURCE_DELAY,timeout,Medium,WARNING,Task exceeded configured timeout.
+RUN-0014,orders_pipeline,RETRY_EXHAUSTED,timeout,Critical,FAILED,Task exceeded configured timeout.
+RUN-0015,delivery_pipeline,TIMEOUT,quality_threshold_breach,High,WARNING,Quality failures exceeded warning threshold.
+RUN-0016,delivery_pipeline,RETRY_EXHAUSTED,source_delay,High,FAILED,Source data arrived later than expected.
+RUN-0018,inventory_pipeline,TIMEOUT,timeout,Medium,WARNING,Task exceeded configured timeout.
+RUN-0019,orders_pipeline,TIMEOUT,source_delay,High,FAILED,Source data arrived later than expected.
+RUN-0021,delivery_pipeline,SOURCE_DELAY,timeout,High,WARNING,Task exceeded configured timeout.
+RUN-0022,orders_pipeline,SOURCE_DELAY,quality_threshold_breach,High,FAILED,Quality failures exceeded warning threshold.
+RUN-0024,inventory_pipeline,DQ_WARN,retry_exhausted,Medium,WARNING,Retry limit reached.
+RUN-0026,delivery_pipeline,TIMEOUT,retry_exhausted,High,FAILED,Retry limit reached.
+RUN-0027,payments_pipeline,TIMEOUT,timeout,High,WARNING,Task exceeded configured timeout.
+RUN-0028,payments_pipeline,DQ_WARN,timeout,High,FAILED,Task exceeded configured timeout.
+RUN-0030,delivery_pipeline,SOURCE_DELAY,timeout,Medium,WARNING,Task exceeded configured timeout.
+RUN-0031,inventory_pipeline,TIMEOUT,quality_threshold_breach,High,FAILED,Quality failures exceeded warning threshold.
+RUN-0033,payments_pipeline,RETRY_EXHAUSTED,quality_threshold_breach,High,WARNING,Quality failures exceeded warning threshold.
+RUN-0034,payments_pipeline,SOURCE_DELAY,retry_exhausted,High,FAILED,Retry limit reached.
+RUN-0036,orders_pipeline,RETRY_EXHAUSTED,quality_threshold_breach,Medium,WARNING,Quality failures exceeded warning threshold.
+RUN-0038,orders_pipeline,DQ_WARN,retry_exhausted,Critical,FAILED,Retry limit reached.
+RUN-0039,delivery_pipeline,TIMEOUT,quality_threshold_breach,Medium,WARNING,Quality failures exceeded warning threshold.
+RUN-0040,orders_pipeline,DQ_WARN,source_delay,High,FAILED,Source data arrived later than expected.
+RUN-0042,payments_pipeline,TIMEOUT,timeout,High,WARNING,Task exceeded configured timeout.
+RUN-0043,inventory_pipeline,TIMEOUT,quality_threshold_breach,Critical,FAILED,Quality failures exceeded warning threshold.
+RUN-0045,orders_pipeline,RETRY_EXHAUSTED,quality_threshold_breach,High,WARNING,Quality failures exceeded warning threshold.
+RUN-0046,orders_pipeline,RETRY_EXHAUSTED,timeout,Critical,FAILED,Task exceeded configured timeout.
+RUN-0048,orders_pipeline,TIMEOUT,source_delay,Medium,WARNING,Source data arrived later than expected.
+RUN-0050,delivery_pipeline,RETRY_EXHAUSTED,retry_exhausted,High,FAILED,Retry limit reached.
+RUN-0051,orders_pipeline,DQ_WARN,quality_threshold_breach,Medium,WARNING,Quality failures exceeded warning threshold.
+RUN-0052,inventory_pipeline,SOURCE_DELAY,timeout,Critical,FAILED,Task exceeded configured timeout.
+RUN-0054,payments_pipeline,RETRY_EXHAUSTED,timeout,Medium,WARNING,Task exceeded configured timeout.
+RUN-0055,delivery_pipeline,SOURCE_DELAY,retry_exhausted,Critical,FAILED,Retry limit reached.
+RUN-0057,delivery_pipeline,RETRY_EXHAUSTED,source_delay,Medium,WARNING,Source data arrived later than expected.
+RUN-0058,delivery_pipeline,DQ_WARN,timeout,High,FAILED,Task exceeded configured timeout.
+RUN-0060,delivery_pipeline,RETRY_EXHAUSTED,timeout,High,WARNING,Task exceeded configured timeout.

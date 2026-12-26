@@ -1,0 +1,43 @@
+timestamp,run_id,stage,severity,error_code,message
+2026-12-01 06:00:00,RUN-0001,load,ERROR,LOAD_PARTIAL,Target load stopped after 320 of 500 rows; partial batch detected.
+2026-12-01 06:00:00,RUN-0002,load,WARNING,BATCH_REPLAY,Batch replay after timeout; duplicate order IDs observed.
+2026-12-01 06:00:00,RUN-0003,reconciliation,ERROR,PAY_RECON_DIFF,Successful payment count and amount do not reconcile with paid orders.
+2026-12-01 06:00:00,RUN-0004,extract,ERROR,SCHEMA_DRIFT,Incoming field unit_price changed type from decimal to string.
+2026-12-01 06:00:00,RUN-0005,extract,WARNING,LATE_ARRIVAL,Records have event dates earlier than stored watermark.
+2026-12-01 06:00:00,RUN-0006,validation,WARNING,DQ_THRESHOLD,"Invalid dates, missing foreign keys, or negative quantities exceed threshold."
+2026-12-16 06:00:00,RUN-0007,extract,WARNING,RETRY_EXHAUSTED,Source data arrived later than expected.
+2026-12-05 06:00:00,RUN-0009,validate,WARNING,RETRY_EXHAUSTED,Retry limit reached.
+2026-12-13 06:00:00,RUN-0010,validate,ERROR,SOURCE_DELAY,Task exceeded configured timeout.
+2026-12-09 06:00:00,RUN-0012,transform,WARNING,SOURCE_DELAY,Task exceeded configured timeout.
+2026-12-08 06:00:00,RUN-0014,load,ERROR,RETRY_EXHAUSTED,Task exceeded configured timeout.
+2026-12-18 06:00:00,RUN-0015,load,ERROR,TIMEOUT,Quality failures exceeded warning threshold.
+2026-12-09 06:00:00,RUN-0016,validate,WARNING,RETRY_EXHAUSTED,Source data arrived later than expected.
+2026-12-21 06:00:00,RUN-0018,validate,WARNING,TIMEOUT,Task exceeded configured timeout.
+2026-12-26 06:00:00,RUN-0019,validate,WARNING,TIMEOUT,Source data arrived later than expected.
+2026-12-19 06:00:00,RUN-0021,transform,ERROR,SOURCE_DELAY,Task exceeded configured timeout.
+2026-12-19 06:00:00,RUN-0022,extract,WARNING,SOURCE_DELAY,Quality failures exceeded warning threshold.
+2026-12-16 06:00:00,RUN-0024,transform,WARNING,DQ_WARN,Retry limit reached.
+2026-12-04 06:00:00,RUN-0026,validate,WARNING,TIMEOUT,Retry limit reached.
+2026-12-09 06:00:00,RUN-0027,load,ERROR,TIMEOUT,Task exceeded configured timeout.
+2026-12-22 06:00:00,RUN-0028,extract,WARNING,DQ_WARN,Task exceeded configured timeout.
+2026-12-11 06:00:00,RUN-0030,extract,WARNING,SOURCE_DELAY,Task exceeded configured timeout.
+2026-12-10 06:00:00,RUN-0031,extract,WARNING,TIMEOUT,Quality failures exceeded warning threshold.
+2026-12-11 06:00:00,RUN-0033,transform,ERROR,RETRY_EXHAUSTED,Quality failures exceeded warning threshold.
+2026-12-06 06:00:00,RUN-0034,extract,WARNING,SOURCE_DELAY,Retry limit reached.
+2026-12-09 06:00:00,RUN-0036,load,WARNING,RETRY_EXHAUSTED,Quality failures exceeded warning threshold.
+2026-12-02 06:00:00,RUN-0038,load,ERROR,DQ_WARN,Retry limit reached.
+2026-12-16 06:00:00,RUN-0039,load,WARNING,TIMEOUT,Quality failures exceeded warning threshold.
+2026-12-14 06:00:00,RUN-0040,transform,WARNING,DQ_WARN,Source data arrived later than expected.
+2026-12-26 06:00:00,RUN-0042,transform,ERROR,TIMEOUT,Task exceeded configured timeout.
+2026-12-20 06:00:00,RUN-0043,validate,ERROR,TIMEOUT,Quality failures exceeded warning threshold.
+2026-12-08 06:00:00,RUN-0045,load,ERROR,RETRY_EXHAUSTED,Quality failures exceeded warning threshold.
+2026-12-25 06:00:00,RUN-0046,extract,ERROR,RETRY_EXHAUSTED,Task exceeded configured timeout.
+2026-12-26 06:00:00,RUN-0048,extract,WARNING,TIMEOUT,Source data arrived later than expected.
+2026-12-17 06:00:00,RUN-0050,transform,WARNING,RETRY_EXHAUSTED,Retry limit reached.
+2026-12-08 06:00:00,RUN-0051,validate,WARNING,DQ_WARN,Quality failures exceeded warning threshold.
+2026-12-18 06:00:00,RUN-0052,validate,ERROR,SOURCE_DELAY,Task exceeded configured timeout.
+2026-12-24 06:00:00,RUN-0054,load,WARNING,RETRY_EXHAUSTED,Task exceeded configured timeout.
+2026-12-11 06:00:00,RUN-0055,extract,ERROR,SOURCE_DELAY,Retry limit reached.
+2026-12-04 06:00:00,RUN-0057,load,WARNING,RETRY_EXHAUSTED,Source data arrived later than expected.
+2026-12-16 06:00:00,RUN-0058,transform,WARNING,DQ_WARN,Task exceeded configured timeout.
+2026-12-17 06:00:00,RUN-0060,transform,ERROR,RETRY_EXHAUSTED,Task exceeded configured timeout.

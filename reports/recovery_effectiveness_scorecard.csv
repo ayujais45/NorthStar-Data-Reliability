@@ -1,0 +1,5 @@
+pipeline,total_simulated_events,verification_passed,rollback_passed,verification_success_rate,rollback_success_rate,recovery_effectiveness_score,approval_decisions,approved_actions,rejected_actions,approval_rate_percent,assessment_type
+delivery_pipeline,14,14,14,100.0,100.0,100.0,0,0,0,0.0,Simulation-Based
+inventory_pipeline,8,8,8,100.0,100.0,100.0,0,0,0,0.0,Simulation-Based
+orders_pipeline,14,14,14,100.0,100.0,100.0,1,1,0,100.0,Simulation-Based
+payments_pipeline,6,6,6,100.0,100.0,100.0,0,0,0,0.0,Simulation-Based
